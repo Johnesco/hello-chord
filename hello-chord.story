@@ -19,9 +19,8 @@ story
 ## ROOMS
 ## ===========================================================================
 
-create the Porch
+create the Porch aka church porch, doorway
   a room
-  aka church porch, doorway
   north to the Nave
   south is blocked: no-leaving
 
@@ -32,9 +31,8 @@ create the Porch
   A narrow stone porch, dry only by comparison. The church door stands
   open to the north. The rain is to the south, and it is not letting up.
 
-create the Nave
+create the Nave aka church, aisle
   a room
-  aka church, aisle
   east to the Vestry
   up to the Bell Loft through the hatch
 
@@ -42,16 +40,14 @@ create the Nave
   small door in the corner leads east to the vestry, and a ladder climbs
   to a hatch in the ceiling.
 
-create the Vestry
+create the Vestry aka robing room
   a room
-  aka robing room
 
   A cramped room smelling of candle wax and damp wool. An iron hook is
   screwed into the wall at eye height. The nave is back to the west.
 
-create the Bell Loft
+create the Bell Loft aka loft, tower, bell tower
   a room
-  aka loft, tower, bell tower
   score climbed worth 5
 
   first time
@@ -80,15 +76,13 @@ create Rowan
 ## THINGS
 ## ===========================================================================
 
-create the hatch
-  a door, lockable with the brass key
-  aka loft hatch, trapdoor, door
+create the hatch aka loft hatch, trapdoor, door
+  a door, singular, lockable with the brass key
 
   A square hatch in the ceiling with a keyhole set into its frame.
 
-create the hymn board
-  a thing
-  aka board, hymn, hymns, numbers, pillar
+create the hymn board aka board, hymn, hymns, numbers, pillar
+  a thing, singular
   scenery, readable
   in the Nave
 
@@ -103,42 +97,37 @@ create the hymn board
       THE KEY IS ON THE HOOK.
   end on
 
-create the pews
+create the pews aka pew, benches, bench
   a thing
-  aka pew, benches, bench
   scenery, plural
   in the Nave
 
   Dark oak pews, polished by generations of fidgeting.
 
-create the altar
-  a thing
-  aka table
+create the altar aka table
+  a thing, singular
   scenery
   in the Nave
 
   A plain stone altar with nothing on it.
 
-create the ladder
-  a thing
-  aka rungs
+create the ladder aka rungs
+  a thing, singular
   scenery
   in the Nave
 
   A wooden ladder bolted to the wall, rising to the hatch.
 
-create the iron hook
-  a supporter
-  aka hook
+create the iron hook aka hook
+  a supporter, singular
   scenery
   holds 1
   in the Vestry
 
   An iron hook, the plain kind meant for a coat or a key.
 
-create the brass key
-  a thing
-  aka key
+create the brass key aka key
+  a thing, singular
   on the iron hook
   score found-key worth 5
 
@@ -148,9 +137,8 @@ create the brass key
     award found-key
   end after
 
-create the red rope
-  a thing
-  aka red, red bell rope, red bell
+create the red rope aka red, red bell rope, red bell
+  a thing, singular
   scenery, pullable
   in the Bell Loft
   states: slack, pulled
@@ -165,9 +153,8 @@ create the red rope
       round note that goes on longer than seems reasonable.
   end on
 
-create the white rope
-  a thing
-  aka white, white bell rope, white bell
+create the white rope aka white, white bell rope, white bell
+  a thing, singular
   scenery, pullable
   in the Bell Loft
   states: slack, pulled
@@ -183,9 +170,8 @@ create the white rope
       two notes hang together in the air.
   end on
 
-create the blue rope
-  a thing
-  aka blue, blue bell rope, blue bell
+create the blue rope aka blue, blue bell rope, blue bell
+  a thing, singular
   scenery, pullable
   in the Bell Loft
   states: slack, pulled
