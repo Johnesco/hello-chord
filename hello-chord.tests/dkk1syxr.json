@@ -121,7 +121,7 @@
         "contains": [
           "Bell Loft",
           "Three ropes hang in a row",
-          "You have risen to the rank of a Sexton."
+          "You have risen to the rank of Sexton."
         ],
         "states": [
           "player.location = Bell Loft"

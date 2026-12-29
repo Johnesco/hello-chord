@@ -93,7 +93,7 @@ You open the hatch.
 Bell Loft
 You climb through the hatch into the loft. Three ropes hang in a row, each rising into the dark toward a bell you cannot see.
 
-You have risen to the rank of a Sexton.
+You have risen to the rank of Sexton.
 
 > x red rope
 A thick rope wound in red wool, tied off at waist height.
@@ -123,7 +123,7 @@ The red rope is still swinging gently. Its bell has said its piece.
 You pull the white rope. A second bell rings out, higher, and the two notes hang together in the air.
 
 > score
-You have scored 10 out of 20, earning you the rank of a Sexton.
+You have scored 10 out of 20, earning you the rank of Sexton.
 
 > down
 Nave
@@ -180,6 +180,6 @@ The white rope is fixed in place.
 > pull blue rope
 You pull the blue rope. The third bell joins the other two, and for a long moment the tower holds a single chord over the wet fields. Below, the rain eases. Hello, Chord.
 
-You have risen to the rank of a Bell-Ringer.
+You have risen to the rank of Bell-Ringer.
 
 [The story has ended. RESTART, RESTORE or UNDO]
